@@ -199,12 +199,6 @@ pyspark
 
 ---
 
-## 👤 Author
+## 👤 Author 
+[@Goomohamed](https://github.com/Goomohamed)
 
-**Mohamed** — [@Goomohamed](https://github.com/Goomohamed)
-
----
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
